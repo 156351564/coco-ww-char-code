@@ -2,8 +2,8 @@
   "repository": "wk321425/coco-ww-char-code",
   "pageUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json",
-  "totalTeams": 51,
-  "totalCodes": 72,
+  "totalTeams": 53,
+  "totalCodes": 74,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -2893,6 +2893,73 @@
       ]
     },
     {
+      "team": "JingRan, Mortefi, Shorekeeper",
+      "slug": "JingRan_Mortefi_Shorekeeper",
+      "members": [
+        "JingRan",
+        "Mortefi",
+        "Shorekeeper"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/JingRan_Mortefi_Shorekeeper.json",
+      "codes": [
+        {
+          "filename": "JingRan_Mortefi_Shorekeeper_SoukNow_1.0.0.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/JingRan_Mortefi_Shorekeeper_SoukNow_1.0.0.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/JingRan_Mortefi_Shorekeeper_SoukNow_1.0.0.zip",
+          "name": "JingRan_Mortefi_Shorekeeper",
+          "description": "景莫守极速轮切合轴（守岸人合轴接力 + 莫特斐出场A/强化E/满协奏凶鹭 + 景燃四重击与自动处决）\n场景：矩阵/深塔\n样本：01景燃 60莫特斐 00守岸人\n位置：1号位景燃 2号位莫特斐 3号位守岸人\n共效：景燃130 莫特斐140 守岸人250\n持宏：景燃。建议 1 号位站景燃开局（开局景->闪切莫触发出场A->切守，0 延迟蹭协奏）。\n启动轴：守 A1A2 -> E -> 2A满回路 -> 重击1 -> R -> [合轴莫A+E回守] -> 3A闪AZ -> Q -> 变奏莫 -> 莫强化E -> R -> A+E打满协奏 -> 无常凶鹭Q -> 变奏景 -> 景Q -> R -> 按住左键四重击(含安全窗口自动处决) -> 满协奏补能 -> 变奏守。\n循环轴：守变奏入场 -> A1A2 -> E -> [合轴莫(出场A+E) -> 景(吃球+E/短A补能) -> 闪切莫(出场A) -> 回守] -> 2A满回路 -> 重击 -> Q -> R -> 变奏莫 -> 莫 -> 景 -> 变奏守。\n提醒：画面 16:9、默认键位、HUD 不缩放、稳定 60 帧及以上；莫特斐推荐轻云出月+无常凶鹭，无严格武器限制。",
+          "author": "SoukNow",
+          "version": "1.0.0",
+          "team": "JingRan, Mortefi, Shorekeeper",
+          "members": [
+            "JingRan",
+            "Mortefi",
+            "Shorekeeper"
+          ],
+          "size": 51082,
+          "sizeFormatted": "49.88 KB",
+          "timestamp": 1797399284,
+          "modifiedAt": "2026-12-16T05:34:44.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "JingRan",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Mortefi",
+                "chain": 6,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 140
+              },
+              {
+                "char": "ShoreKeeper",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 250
+              }
+            ],
+            "notes": "景莫守极速轮切合轴（守岸人合轴接力 + 莫特斐出场A/强化E/满协奏凶鹭 + 景燃四重击与自动处决）\n持宏：景燃。建议 1 号位站景燃开局（开局景->闪切莫触发出场A->切守，0 延迟蹭协奏）。\n启动轴：守 A1A2 -> E -> 2A满回路 -> 重击1 -> R -> [合轴莫A+E回守] -> 3A闪AZ -> Q -> 变奏莫 -> 莫强化E -> R -> A+E打满协奏 -> 无常凶鹭Q -> 变奏景 -> 景Q -> R -> 按住左键四重击(含安全窗口自动处决) -> 满协奏补能 -> 变奏守。\n循环轴：守变奏入场 -> A1A2 -> E -> [合轴莫(出场A+E) -> 景(吃球+E/短A补能) -> 闪切莫(出场A) -> 回守] -> 2A满回路 -> 重击 -> Q -> R -> 变奏莫 -> 莫 -> 景 -> 变奏守。\n提醒：画面 16:9、默认键位、HUD 不缩放、稳定 60 帧及以上；莫特斐推荐轻云出月+无常凶鹭，无严格武器限制。"
+          }
+        }
+      ]
+    },
+    {
       "team": "Jiyan, Mortefi, Verina",
       "slug": "Jiyan_Mortefi_Verina",
       "members": [
@@ -3371,6 +3438,73 @@
           "sizeFormatted": "13.23 KB",
           "timestamp": 1791900568,
           "modifiedAt": "2026-10-13T14:09:28.000Z"
+        }
+      ]
+    },
+    {
+      "team": "Rebecca, Suisui, Yangyang: Xuanling",
+      "slug": "Rebecca_Suisui_Yangyang_Xuanling",
+      "members": [
+        "Rebecca",
+        "Suisui",
+        "Yangyang: Xuanling"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Rebecca_Suisui_Yangyang_Xuanling.json",
+      "codes": [
+        {
+          "filename": "Rebecca_Suisui_Yangyang_Xuanling_SoukNow_1.0.0.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Rebecca_Suisui_Yangyang_Xuanling_SoukNow_1.0.0.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Rebecca_Suisui_Yangyang_Xuanling_SoukNow_1.0.0.zip",
+          "name": "Rebecca_Suisui_Yangyang_Xuanling",
+          "description": "秧丽穗双合轴循环（穗穗一站到底 + 丽贝卡脱手重击/Q闪断R + 秧秧1苍1羽）\n场景：矩阵/深塔\n样本：01秧秧·玄翎 01丽贝卡 00穗穗\n位置：不限\n共效：秧秧·玄翎130 丽贝卡135 穗穗260\n武器：穗穗 奇幻变奏 5精\n实机已跑通（2K 实测单圈约 45~48s，全程 0 告警，穗穗山河/延奏/重明照影与烟岚/丽延奏/凶鹭全程覆盖 1苍1羽）。\n持宏：秧秧·玄翎；推荐 1 秧秧·玄翎 / 2 丽贝卡 / 3 穗穗（位置不限，开局自动切秧秧起手）。\n循环简述：穗快速协奏变奏丽 -> 丽霰弹E切秧1削流响 -> 丽蹲射+战术闪避+强化重击脱手切秧2清流响 -> 丽Q右键闪断动画+R重机枪大烟花秒切秧 -> 秧 1苍+R+1羽(含自动处决) -> 变奏穗。\n提醒：画面 16:9、默认键位、HUD 不缩放、稳定 60 帧及以上；丽贝卡轻云无常凶鹭或常规声骸均可，穗穗奇幻变奏或专武均可。",
+          "author": "SoukNow",
+          "version": "1.0.0",
+          "team": "Rebecca, Suisui, Yangyang: Xuanling",
+          "members": [
+            "Rebecca",
+            "Suisui",
+            "Yangyang: Xuanling"
+          ],
+          "size": 60380,
+          "sizeFormatted": "58.96 KB",
+          "timestamp": 1797399276,
+          "modifiedAt": "2026-12-16T05:34:36.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": true,
+            "members": [
+              {
+                "char": "YangYangSp",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Rebecca",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 135
+              },
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "奇幻变奏",
+                "refine": 5,
+                "er": 260
+              }
+            ],
+            "notes": "秧丽穗双合轴循环（穗穗一站到底 + 丽贝卡脱手重击/Q闪断R + 秧秧1苍1羽）\n实机已跑通（2K 实测单圈约 45~48s，全程 0 告警，穗穗山河/延奏/重明照影与烟岚/丽延奏/凶鹭全程覆盖 1苍1羽）。\n持宏：秧秧·玄翎；推荐 1 秧秧·玄翎 / 2 丽贝卡 / 3 穗穗（位置不限，开局自动切秧秧起手）。\n循环简述：穗快速协奏变奏丽 -> 丽霰弹E切秧1削流响 -> 丽蹲射+战术闪避+强化重击脱手切秧2清流响 -> 丽Q右键闪断动画+R重机枪大烟花秒切秧 -> 秧 1苍+R+1羽(含自动处决) -> 变奏穗。\n提醒：画面 16:9、默认键位、HUD 不缩放、稳定 60 帧及以上；丽贝卡轻云无常凶鹭或常规声骸均可，穗穗奇幻变奏或专武均可。"
+          }
         }
       ]
     },
